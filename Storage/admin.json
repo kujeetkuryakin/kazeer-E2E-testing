@@ -1,0 +1,30 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://dev-kazeer.wins.web.id",
+      "localStorage": [
+        {
+          "name": "auth_user",
+          "value": "{\"id\":\"d1a3c20a-e666-45f9-87d6-d14ec718e098\",\"fullName\":\"vladimirbatface@gmail.com\",\"email\":\"vladimirbatface@gmail.com\",\"phone\":\"\",\"roleId\":\"role_store_admin\",\"tenantId\":\"a5f1d5ad-7489-4f31-8686-5395cb2686d2\",\"isSubscribe\":0,\"status\":\"Active\"}"
+        },
+        {
+          "name": "auth_token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMWEzYzIwYS1lNjY2LTQ1ZjktODdkNi1kMTRlYzcxOGUwOTgiLCJ0ZW5hbnQiOiJhNWYxZDVhZC03NDg5LTRmMzEtODY4Ni01Mzk1Y2IyNjg2ZDIiLCJyb2xlIjoiU1RPUkVfQURNSU4iLCJpYXQiOjE3NzczNDk5NjMsImV4cCI6MTc3NzQzNjM2M30.9ffejaflQ27AfmJY7Rbvn8a7Bw3UmCNc7pNW2uk8OxI"
+        },
+        {
+          "name": "auth_role",
+          "value": "Store Admin"
+        },
+        {
+          "name": "tenantId",
+          "value": "dev-kazeer"
+        },
+        {
+          "name": "kazeer_tenant_id",
+          "value": "a5f1d5ad-7489-4f31-8686-5395cb2686d2"
+        }
+      ]
+    }
+  ]
+}
