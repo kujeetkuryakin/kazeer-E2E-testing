@@ -6,5 +6,5 @@ setup('admin login and save session', async ({ page }) => {
     await loginPage.goto();
     await loginPage.login('vladimirbatface@gmail.com', '12344321');
     await page.waitForURL('https://dev-kazeer.wins.web.id/app/dashboard');
-    await page.context().storageState({ path: 'Storage/admin.json' });
+    await page.context().storageState({ path: 'storage/admin.json' });
 });

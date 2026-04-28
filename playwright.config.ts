@@ -25,11 +25,11 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    /* Base URL to use in actions like `await page.goto('')`. */
-    // baseURL: 'http://localhost:3000',
+    baseURL: 'https://dev-kazeer.wins.web.id',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    screenshot: 'on-failure',
   },
 
   /* Configure projects for major browsers */
@@ -38,32 +38,14 @@ export default defineConfig({
     { name: 'setup', testMatch: /.*\.setup\.ts/ },
 
     {
-      name: 'chromium',
-      use: { 
+      name: 'admin',
+      use: {
         ...devices['Desktop Chrome'],
-        // Uncomment the line below to use the saved session by default
-        // storageState: 'Storage/admin.json',
+        storageState: 'storage/admin.json'
       },
       dependencies: ['setup'],
     },
 
-    {
-      name: 'firefox',
-      use: { 
-        ...devices['Desktop Firefox'],
-        // storageState: 'Storage/admin.json',
-      },
-      dependencies: ['setup'],
-    },
-
-    {
-      name: 'webkit',
-      use: { 
-        ...devices['Desktop Safari'],
-        // storageState: 'Storage/admin.json',
-      },
-      dependencies: ['setup'],
-    },
 
     /* Test against mobile viewports. */
     // {
